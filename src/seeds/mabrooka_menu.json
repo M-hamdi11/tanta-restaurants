@@ -1,0 +1,1277 @@
+{
+  "restaurant": {
+    "name": {
+      "ar": "مبروكة",
+      "en": "Mabrooka"
+    },
+    "slug": "mabrooka-tanta",
+    "address": {
+      "ar": "شارع الأمين، أمام مسجد الدماطي، طنطا",
+      "en": "El-Amin St., opposite El-Dematy Mosque, Tanta",
+      "city": "Tanta"
+    },
+    "whatsapp": "+201225466667",
+    "phones": [
+      "+201225466667"
+    ],
+    "currency": "EGP",
+    "defaultLanguage": "ar"
+  },
+  "categories": [
+    {
+      "name": {
+        "ar": "الفول والحمص",
+        "en": "Foul & Hummus"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "فول مبروكة",
+            "en": "Mabrooka Foul"
+          },
+          "price": 10,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فول زيت حار",
+            "en": "Foul with Hot Oil"
+          },
+          "price": 13,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فول طعمية",
+            "en": "Foul with Ta’meya"
+          },
+          "price": 15,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mezze_platter.jpg",
+          "imageCredit": {
+            "author": "Shreya13jain",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فول إسكندراني",
+            "en": "Alexandrian Foul"
+          },
+          "price": 16,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "قدسية",
+            "en": "Qudsiya"
+          },
+          "price": 18,
+          "description": {
+            "ar": "فول وحمص كريمي وحب",
+            "en": "Foul with creamy & whole chickpea hummus"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lebanese_style_hummus.jpg",
+          "imageCredit": {
+            "author": "Beyrouthhh",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فول باذنجان تمبورا",
+            "en": "Foul with Tempura Eggplant"
+          },
+          "price": 18,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Fried_sliced_eggplant.jpg",
+          "imageCredit": {
+            "author": "gran",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_sliced_eggplant.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "حمصية",
+            "en": "Hummusiya"
+          },
+          "price": 19,
+          "description": {
+            "ar": "حمص كريمي وحب",
+            "en": "Creamy & whole chickpea hummus"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lebanese_style_hummus.jpg",
+          "imageCredit": {
+            "author": "Beyrouthhh",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فول بالبيض المسلوق",
+            "en": "Foul with Boiled Egg"
+          },
+          "price": 22,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+      "imageCredit": {
+        "author": "Zachbe at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "الطعمية",
+        "en": "Ta’meya"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "طعمية مبروكة",
+            "en": "Mabrooka Ta’meya"
+          },
+          "price": 10,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tameya_Karoleen_Lindberg.jpg",
+          "imageCredit": {
+            "author": "Losttraveller",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tameya_Karoleen_Lindberg.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طعمية سبايسي",
+            "en": "Spicy Ta’meya"
+          },
+          "price": 15,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tameya_Karoleen_Lindberg.jpg",
+          "imageCredit": {
+            "author": "Losttraveller",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tameya_Karoleen_Lindberg.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "عجمية",
+            "en": "Agamiya"
+          },
+          "price": 18,
+          "description": {
+            "ar": "طعمية مع حمص كريمي وحب",
+            "en": "Ta’meya with creamy & whole chickpea hummus"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lebanese_style_hummus.jpg",
+          "imageCredit": {
+            "author": "Beyrouthhh",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طعمية باختيارك",
+            "en": "Ta’meya Your Way"
+          },
+          "price": 22,
+          "description": {
+            "ar": "فارم • باذنجان تمبورا • مكس بينهم",
+            "en": "Farm fries • Tempura eggplant • or a mix of both"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tameya_Karoleen_Lindberg.jpg",
+          "imageCredit": {
+            "author": "Losttraveller",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tameya_Karoleen_Lindberg.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "ملغم",
+            "en": "Malgham"
+          },
+          "price": 30,
+          "description": {
+            "ar": "طعمية + فارم + باذنجان تمبورا + حمص + نصف بيضة",
+            "en": "Ta’meya + farm fries + tempura eggplant + hummus + ½ egg"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mezze_platter.jpg",
+          "imageCredit": {
+            "author": "Shreya13jain",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tameya_Karoleen_Lindberg.jpg",
+      "imageCredit": {
+        "author": "Losttraveller",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tameya_Karoleen_Lindberg.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "البيض",
+        "en": "Eggs"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "مسلوق كلاسيك",
+            "en": "Classic Boiled Egg"
+          },
+          "price": 22,
+          "description": {
+            "ar": "طحينة + دقة مبروكة",
+            "en": "Tahini + Mabrooka dukkah"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+          "imageCredit": {
+            "author": "Nana Pearls",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مسلوق جزرية",
+            "en": "Boiled Egg with Carrot Dip"
+          },
+          "price": 28,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+          "imageCredit": {
+            "author": "Nana Pearls",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مسلوق مهراجا",
+            "en": "Boiled Egg Maharaja"
+          },
+          "price": 28,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+          "imageCredit": {
+            "author": "Nana Pearls",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مسلوق بالمسقعة",
+            "en": "Boiled Egg with Moussaka"
+          },
+          "price": 29,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+          "imageCredit": {
+            "author": "Nana Pearls",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مسلوق كريزي",
+            "en": "Crazy Boiled Egg"
+          },
+          "price": 32,
+          "description": {
+            "ar": "تكساس • رانش • سويت تشيلي",
+            "en": "Texas • Ranch • Sweet chili"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+          "imageCredit": {
+            "author": "Nana Pearls",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+      "imageCredit": {
+        "author": "Nana Pearls",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "ساندوتشات متنوعة",
+        "en": "Mixed Sandwiches"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "مهروسة",
+            "en": "Mahrousa"
+          },
+          "price": 16,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mashed_potatoes.jpg",
+          "imageCredit": {
+            "author": "Pastorius",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashed_potatoes.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "غنوج مشوي",
+            "en": "Grilled Baba Ghanoush"
+          },
+          "price": 18,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Baba_Ganusch.jpg",
+          "imageCredit": {
+            "author": "Maikel",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baba_Ganusch.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مسقعة",
+            "en": "Moussaka"
+          },
+          "price": 19,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Moussaka.jpg",
+          "imageCredit": {
+            "author": "Cifo Buscemi",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moussaka.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مهروسة مهراجا",
+            "en": "Mahrousa Maharaja"
+          },
+          "price": 19,
+          "description": {
+            "ar": "بصل مكرمل سبايسي",
+            "en": "Spicy caramelized onion"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mashed_potatoes.jpg",
+          "imageCredit": {
+            "author": "Pastorius",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashed_potatoes.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "ترويقة جبنة قريش",
+            "en": "Cottage Cheese Tarweeqa"
+          },
+          "price": 25,
+          "description": {
+            "ar": "كريمة جبنة قريش + حبة البركة + خيار + زيت زيتون",
+            "en": "Cottage cheese cream + nigella seeds + cucumber + olive oil"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Cheese_Sandwich.jpg",
+          "imageCredit": {
+            "author": "Allthegoodnamesaregone2",
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Sandwich.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مهروسة بالبيض المسلوق",
+            "en": "Mahrousa with Boiled Egg"
+          },
+          "price": 26,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Egg_Sandwich_001.jpg",
+          "imageCredit": {
+            "author": "Ocdp",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_Sandwich_001.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مهروسة مهراجا بيض مسلوق",
+            "en": "Mahrousa Maharaja with Boiled Egg"
+          },
+          "price": 29,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Egg_Sandwich_001.jpg",
+          "imageCredit": {
+            "author": "Ocdp",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_Sandwich_001.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "باذنجان تمبورا",
+            "en": "Tempura Eggplant"
+          },
+          "price": 32,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Fried_sliced_eggplant.jpg",
+          "imageCredit": {
+            "author": "gran",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_sliced_eggplant.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Egg_Sandwich_001.jpg",
+      "imageCredit": {
+        "author": "Ocdp",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_Sandwich_001.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "الفارم والرومي",
+        "en": "Farm Fries & Romy Cheese"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "فارم كاتشب",
+            "en": "Farm Fries Ketchup"
+          },
+          "price": 24,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/French_fries_and_ketchup.jpg",
+          "imageCredit": {
+            "author": "E4024",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:French_fries_and_ketchup.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فارم سلطة وطحينة",
+            "en": "Farm Fries with Salad & Tahini"
+          },
+          "price": 30,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Seasoned_french_fries.jpg",
+          "imageCredit": {
+            "author": "Corn cheese",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasoned_french_fries.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فارم جزرية",
+            "en": "Farm Fries with Carrot Dip"
+          },
+          "price": 30,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Seasoned_french_fries.jpg",
+          "imageCredit": {
+            "author": "Corn cheese",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasoned_french_fries.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فارم حمص",
+            "en": "Farm Fries with Hummus"
+          },
+          "price": 32,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Seasoned_french_fries.jpg",
+          "imageCredit": {
+            "author": "Corn cheese",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasoned_french_fries.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "كريزي فارم",
+            "en": "Crazy Farm Fries"
+          },
+          "price": 34,
+          "description": {
+            "ar": "تكساس • رانش • سويت تشيلي",
+            "en": "Texas • Ranch • Sweet chili"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Seasoned_french_fries.jpg",
+          "imageCredit": {
+            "author": "Corn cheese",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasoned_french_fries.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "فارم بالبيض المسلوق",
+            "en": "Farm Fries with Boiled Egg"
+          },
+          "price": 34,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Seasoned_french_fries.jpg",
+          "imageCredit": {
+            "author": "Corn cheese",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasoned_french_fries.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "رومي مقلي كاتشب",
+            "en": "Fried Romy Cheese Ketchup"
+          },
+          "price": 40,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg",
+          "imageCredit": {
+            "author": "Andy Li",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "رومي مقلي جزرية",
+            "en": "Fried Romy Cheese with Carrot Dip"
+          },
+          "price": 45,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg",
+          "imageCredit": {
+            "author": "Andy Li",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "كريزي رومي مقلي",
+            "en": "Crazy Fried Romy Cheese"
+          },
+          "price": 50,
+          "description": {
+            "ar": "تكساس • رانش • سويت تشيلي",
+            "en": "Texas • Ranch • Sweet chili"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg",
+          "imageCredit": {
+            "author": "Andy Li",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "الباليستي",
+            "en": "The Ballisty"
+          },
+          "price": 58,
+          "description": {
+            "ar": "قطعتان رومي مقلي + فارم + جزرية + سويت تشيلي",
+            "en": "Two pieces of fried Romy cheese + farm fries + carrot dip + sweet chili"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mezze_platter.jpg",
+          "imageCredit": {
+            "author": "Shreya13jain",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/French_fries_and_ketchup.jpg",
+      "imageCredit": {
+        "author": "E4024",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:French_fries_and_ketchup.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "الحلو",
+        "en": "Sweets"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "مربى قشطة",
+            "en": "Jam & Cream"
+          },
+          "price": 28,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scones_Jam_Cream.jpg",
+          "imageCredit": {
+            "author": "Alpha from Melbourne, Australia",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scones_Jam_Cream.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "حلاوة قشطة",
+            "en": "Halawa & Cream"
+          },
+          "price": 34,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Halwo_003.jpg",
+          "imageCredit": {
+            "author": "Middayexpress",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halwo_003.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "متدلعة",
+            "en": "Metdalla’a"
+          },
+          "price": 42,
+          "description": {
+            "ar": "مكس حلاوة ومربى قشطة",
+            "en": "Halawa, jam & cream mix"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Coffee_and_dessert_served_on_a_table_with_small_cakes%2C_cream%2C_and_jam_alongside_a_cup_of_strong_drink.jpg",
+          "imageCredit": {
+            "author": "Shixart1985",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_and_dessert_served_on_a_table_with_small_cakes%2C_cream%2C_and_jam_alongside_a_cup_of_strong_drink.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Halwo_003.jpg",
+      "imageCredit": {
+        "author": "Middayexpress",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halwo_003.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "طلبات الفول والحمص",
+        "en": "Foul & Hummus Plates"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "طلب فول مبروكة",
+            "en": "Mabrooka Foul Plate"
+          },
+          "price": 20,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طلب فول زيت حار",
+            "en": "Foul with Hot Oil Plate"
+          },
+          "price": 25,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طلب فول إسكندراني",
+            "en": "Alexandrian Foul Plate"
+          },
+          "price": 28,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طلب قدسية",
+            "en": "Qudsiya Plate"
+          },
+          "price": 28,
+          "description": {
+            "ar": "فول وحمص كريمي وحب",
+            "en": "Foul with creamy & whole chickpea hummus"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طلب فول بالبيض المسلوق",
+            "en": "Foul with Boiled Egg Plate"
+          },
+          "price": 30,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+          "imageCredit": {
+            "author": "Zachbe at en.wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "طلب حمصية",
+            "en": "Hummus Plate"
+          },
+          "price": 42,
+          "description": {
+            "ar": "حمص كريمي + حمص حب",
+            "en": "Creamy hummus + whole chickpeas"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lebanese_style_hummus.jpg",
+          "imageCredit": {
+            "author": "Beyrouthhh",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lebanese_style_hummus.jpg",
+      "imageCredit": {
+        "author": "Beyrouthhh",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "علب مبروكة",
+        "en": "Mabrooka Boxes"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "مهروسة",
+            "en": "Mahrousa"
+          },
+          "price": 20,
+          "description": {
+            "ar": "وسط / كبير",
+            "en": "Medium / Large"
+          },
+          "variants": [
+            {
+              "name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "price": 20
+            },
+            {
+              "name": {
+                "ar": "كبير",
+                "en": "Large"
+              },
+              "price": 30
+            }
+          ],
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mashed_potatoes.jpg",
+          "imageCredit": {
+            "author": "Pastorius",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashed_potatoes.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مهروسة مهراجا",
+            "en": "Mahrousa Maharaja"
+          },
+          "price": 20,
+          "description": {
+            "ar": "وسط / كبير",
+            "en": "Medium / Large"
+          },
+          "variants": [
+            {
+              "name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "price": 20
+            },
+            {
+              "name": {
+                "ar": "كبير",
+                "en": "Large"
+              },
+              "price": 30
+            }
+          ],
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mashed_potatoes.jpg",
+          "imageCredit": {
+            "author": "Pastorius",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashed_potatoes.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "مسقعة",
+            "en": "Moussaka"
+          },
+          "price": 20,
+          "description": {
+            "ar": "وسط / كبير",
+            "en": "Medium / Large"
+          },
+          "variants": [
+            {
+              "name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "price": 20
+            },
+            {
+              "name": {
+                "ar": "كبير",
+                "en": "Large"
+              },
+              "price": 30
+            }
+          ],
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Moussaka.jpg",
+          "imageCredit": {
+            "author": "Cifo Buscemi",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moussaka.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "غنوج مشوي",
+            "en": "Grilled Baba Ghanoush"
+          },
+          "price": 20,
+          "description": {
+            "ar": "وسط / كبير",
+            "en": "Medium / Large"
+          },
+          "variants": [
+            {
+              "name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "price": 20
+            },
+            {
+              "name": {
+                "ar": "كبير",
+                "en": "Large"
+              },
+              "price": 30
+            }
+          ],
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Baba_Ganusch.jpg",
+          "imageCredit": {
+            "author": "Maikel",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baba_Ganusch.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "باذنجان تمبورا",
+            "en": "Tempura Eggplant"
+          },
+          "price": 30,
+          "description": {
+            "ar": "وسط / كبير",
+            "en": "Medium / Large"
+          },
+          "variants": [
+            {
+              "name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "price": 30
+            },
+            {
+              "name": {
+                "ar": "كبير",
+                "en": "Large"
+              },
+              "price": 40
+            }
+          ],
+          "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Fried_sliced_eggplant.jpg",
+          "imageCredit": {
+            "author": "gran",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_sliced_eggplant.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "جبنة قريش",
+            "en": "Cottage Cheese"
+          },
+          "price": 30,
+          "description": {
+            "ar": "وسط / كبير",
+            "en": "Medium / Large"
+          },
+          "variants": [
+            {
+              "name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "price": 30
+            },
+            {
+              "name": {
+                "ar": "كبير",
+                "en": "Large"
+              },
+              "price": 45
+            }
+          ],
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Cottagecheese200px.jpg",
+          "imageCredit": {
+            "author": "FASTILY ^{(TALK)}",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cottagecheese200px.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mezze_platter.jpg",
+      "imageCredit": {
+        "author": "Shreya13jain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "طلبات متنوعة",
+        "en": "Extras"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "طعمية ٧ أقراص",
+            "en": "Ta’meya (7 pieces)"
+          },
+          "price": 15,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tameya_Karoleen_Lindberg.jpg",
+          "imageCredit": {
+            "author": "Losttraveller",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tameya_Karoleen_Lindberg.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "بيض مسلوق",
+            "en": "Boiled Eggs"
+          },
+          "price": 24,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Boiled_eggs_on_a_white_plate.jpg",
+          "imageCredit": {
+            "author": "Nana Pearls",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiled_eggs_on_a_white_plate.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "رومي مقلي كاتشب",
+            "en": "Fried Romy Cheese Ketchup"
+          },
+          "price": 41,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg",
+          "imageCredit": {
+            "author": "Andy Li",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Fried_Halloumi_-_Sheppy's_2025-07-27.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "باكت فارم",
+            "en": "Farm Fries Pack"
+          },
+          "price": 44,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Seasoned_french_fries.jpg",
+          "imageCredit": {
+            "author": "Corn cheese",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasoned_french_fries.jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "رغيف شامي",
+            "en": "Shami Bread"
+          },
+          "price": 2.5,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Pita_Bread.JPG",
+          "imageCredit": {
+            "author": "Miansari66",
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pita_Bread.JPG"
+          }
+        },
+        {
+          "name": {
+            "ar": "رغيف بلدي",
+            "en": "Baladi Bread"
+          },
+          "price": 2.5,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Baladi_bread.JPG",
+          "imageCredit": {
+            "author": "Cairocamels B. Simpson",
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baladi_bread.JPG"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Baladi_bread.JPG",
+      "imageCredit": {
+        "author": "Cairocamels B. Simpson",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baladi_bread.JPG"
+      }
+    },
+    {
+      "name": {
+        "ar": "مقبلات مبروكة",
+        "en": "Mabrooka Appetizers"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "مخلل مكس",
+            "en": "Mixed Pickles"
+          },
+          "price": 5,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mixed_Pickles_(9370-72).jpg",
+          "imageCredit": {
+            "author": "Raimond Spekking     ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mixed_Pickles_(9370-72).jpg"
+          }
+        },
+        {
+          "name": {
+            "ar": "علبة مقبلات من اختيارك",
+            "en": "Appetizer Box of Your Choice"
+          },
+          "price": 15,
+          "description": {
+            "ar": "باذنجان مخلل • بطاطس مهروسة • جرمان بوتيتو • سلطة خضراء • أصابع خضار • خيار مخلل • مخلل بوليف",
+            "en": "Pickled eggplant • Mashed potatoes • German potato • Green salad • Veggie sticks • Pickled cucumber • Mixed pickles"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mezze_platter.jpg",
+          "imageCredit": {
+            "author": "Shreya13jain",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mixed_Pickles_(9370-72).jpg",
+      "imageCredit": {
+        "author": "Raimond Spekking     ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mixed_Pickles_(9370-72).jpg"
+      }
+    },
+    {
+      "name": {
+        "ar": "الصوصات",
+        "en": "Sauces"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "علبة صوص كلاسيك",
+            "en": "Classic Sauce Box"
+          },
+          "price": 12,
+          "description": {
+            "ar": "سبايسي • طحينة • جزرية",
+            "en": "Spicy • Tahini • Carrot dip"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tahini_Sauce.JPG",
+          "imageCredit": {
+            "author": "Miansari66",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahini_Sauce.JPG"
+          }
+        },
+        {
+          "name": {
+            "ar": "علبة صوص كريزي",
+            "en": "Crazy Sauce Box"
+          },
+          "price": 18,
+          "description": {
+            "ar": "تكساس • رانش • سويت تشيلي",
+            "en": "Texas • Ranch • Sweet chili"
+          },
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sweet_chilli_sauce.jpg",
+          "imageCredit": {
+            "author": "Tim Parkinson from Sheffield, UK",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweet_chilli_sauce.jpg"
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tahini_Sauce.JPG",
+      "imageCredit": {
+        "author": "Miansari66",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahini_Sauce.JPG"
+      }
+    },
+    {
+      "name": {
+        "ar": "المشروبات",
+        "en": "Drinks"
+      },
+      "items": [
+        {
+          "name": {
+            "ar": "مياه",
+            "en": "Water"
+          },
+          "price": 10,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Glass_of_Water.JPG",
+          "imageCredit": {
+            "author": "Jorge Barrios",
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Water.JPG"
+          }
+        },
+        {
+          "name": {
+            "ar": "كركر",
+            "en": "Karkar"
+          },
+          "price": 22,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Glass_of_Water.JPG",
+          "imageCredit": {
+            "author": "Jorge Barrios",
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Water.JPG",
+            "note": "Placeholder image; replace with a photo of Karkar."
+          }
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Glass_of_Water.JPG",
+      "imageCredit": {
+        "author": "Jorge Barrios",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glass_of_Water.JPG"
+      }
+    }
+  ]
+}
