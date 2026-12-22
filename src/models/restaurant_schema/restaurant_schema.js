@@ -9,6 +9,11 @@ const restaurantSchema = new mongoose.Schema(
 
     slug: { type: String, unique: true },
 
+    cuisineCategoryIds: [{
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "CuisineCategory",
+    }],
+
     tagline: {
       ar: { type: String },
       en: { type: String },
@@ -45,5 +50,6 @@ const restaurantSchema = new mongoose.Schema(
 );
 
 restaurantSchema.index({ isActive: 1, createdAt: -1 });
+restaurantSchema.index({ cuisineCategoryIds: 1, isActive: 1 });
 
 export const Restaurant = mongoose.model("Restaurant", restaurantSchema);

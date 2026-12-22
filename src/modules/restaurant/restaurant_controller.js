@@ -2,7 +2,7 @@ import * as restaurantService from "./restaurant_service.js";
 
 export const getRestaurants = async (req, res, next) => {
   try {
-    const restaurants = await restaurantService.getAllRestaurants();
+    const restaurants = await restaurantService.getAllRestaurants({ cuisine: req.query.cuisine });
 
     res.status(200).json({
       success: true,

@@ -3,16 +3,10 @@ import { itemRepository } from "../item/item_repository.js";
 import { restaurantRepository } from "../restaurant/restaurant_repository.js";
 import { AppError } from "../../utils/AppError.js";
 import { assertValidObjectId } from "../../utils/validateObjectId.js";
-
-// Calculate in minor units to avoid accumulating floating point errors.
-const toMinorUnits = (price) => {
-  const units = Math.round(price * 100);
-  if (typeof price !== "number" || !Number.isFinite(price) || price < 0 ||
-      !Number.isSafeInteger(units) || Math.abs(price * 100 - units) > 0.000001) {
-    throw new AppError("Invalid menu price", 500);
-  }
-  return units;
-};
+import { toMinorUnits, checkedUnits } from "../../utils/money.js";
+import { offerRepository } from "../offer/offer_repository.js";
+import { applyOffers } from "../offer/offer_service.js";
+import { buildOrderResponse } from "./order_whatsapp.js";
 
 export const buildOrderItems = (requestedItems, menuItems) => {
   if (!Array.isArray(requestedItems) || requestedItems.length === 0) {
@@ -53,7 +47,8 @@ export const buildOrderItems = (requestedItems, menuItems) => {
 
 export const createOrder = async (restaurantId, body) => {
   assertValidObjectId(restaurantId, "restaurant id");
-  if (!(await restaurantRepository.existsActive(restaurantId))) {
+  const restaurant = await restaurantRepository.findActiveById(restaurantId);
+  if (!restaurant) {
     throw new AppError("Restaurant not found", 404);
   }
   const { customer, orderType, items: requestedItems, notes } = body || {};
@@ -82,16 +77,31 @@ export const createOrder = async (restaurantId, body) => {
     isAvailable: true,
   });
   const { items, subtotal } = buildOrderItems(requestedItems, menuItems);
+  const activeOffers = await offerRepository.findActive(restaurantId);
+  const discounted = applyOffers(items, activeOffers);
+  const totalUnits = checkedUnits(toMinorUnits(subtotal) - toMinorUnits(discounted.discountTotal));
   // The restaurant model has no delivery fee configured yet.
   const deliveryFee = 0;
-  return await orderRepository.create({
+  const order = await orderRepository.create({
     restaurantId,
     customer: { name: customer.name, phone: customer.phone, address: customer.address },
     orderType,
-    items,
+    items: discounted.items,
     subtotal,
+    discountTotal: discounted.discountTotal,
     deliveryFee,
-    total: subtotal,
+    total: totalUnits / 100,
     notes,
   });
+  return buildOrderResponse(order, restaurant, restaurantId);
+};
+
+export const getOrder = async (restaurantId, id) => {
+  assertValidObjectId(restaurantId, "restaurant id");
+  assertValidObjectId(id, "order id");
+  const restaurant = await restaurantRepository.findActiveById(restaurantId);
+  if (!restaurant) throw new AppError("Restaurant not found", 404);
+  const order = await orderRepository.findOne({ _id: id, restaurantId });
+  if (!order) throw new AppError("Order not found", 404);
+  return buildOrderResponse(order, restaurant, restaurantId);
 };

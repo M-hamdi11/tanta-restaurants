@@ -6,11 +6,11 @@ export class RestaurantRepository extends BaseRepository {
     super(Restaurant);
   }
 
-  async findAllActive() {
+  async findAllActive(filter = {}) {
     return await this.findAll(
-      { isActive: true },
+      { ...filter, isActive: true },
       {
-        select: "name slug tagline logo cover address.city address.ar address.en",
+        select: "name slug tagline logo cover whatsapp address.city address.ar address.en cuisineCategoryIds",
         sort: { createdAt: -1 },
       }
     );

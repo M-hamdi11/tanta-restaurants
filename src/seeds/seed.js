@@ -5,8 +5,14 @@ import { db_connection } from "../db_connection/connection.js";
 import { Restaurant } from "../models/restaurant_schema/restaurant_schema.js";
 import { Category } from "../models/category_schema/category_schema.js";
 import { Item } from "../models/item_schema/item_schema.js";
+import { CuisineCategory } from "../models/cuisine_category_schema/cuisine_category_schema.js";
 
 const data = JSON.parse(await readFile(new URL("./mabrooka_menu.json", import.meta.url), "utf8"));
+const cuisines = JSON.parse(await readFile(new URL("./cuisine_categories.json", import.meta.url), "utf8"));
+const cuisineSlugs = data.cuisineSlugs || [];
+if (!Array.isArray(cuisineSlugs) || cuisineSlugs.some((slug) => !cuisines.some((c) => c.slug === slug))) {
+  throw new Error("Unknown cuisine slug in restaurant seed");
+}
 
 // Validate the input before connecting or writing anything.
 if (!data.restaurant?.slug || !Array.isArray(data.categories)) {
@@ -25,9 +31,21 @@ for (const category of data.categories) {
 
 try {
   await db_connection();
+  const cuisineIds = new Map();
+  for (const cuisine of cuisines) {
+    const saved = await CuisineCategory.findOneAndUpdate(
+      { slug: cuisine.slug },
+      { $set: cuisine },
+      { upsert: true, new: true, runValidators: true }
+    );
+    cuisineIds.set(cuisine.slug, saved._id);
+  }
   const restaurant = await Restaurant.findOneAndUpdate(
     { slug: data.restaurant.slug },
-    { $set: data.restaurant },
+    {
+      $set: data.restaurant,
+      $addToSet: { cuisineCategoryIds: { $each: cuisineSlugs.map((slug) => cuisineIds.get(slug)) } },
+    },
     { upsert: true, new: true, runValidators: true }
   );
   let itemCount = 0;

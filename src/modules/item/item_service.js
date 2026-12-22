@@ -3,6 +3,8 @@ import { categoryRepository } from "../category/category_repository.js";
 import { restaurantRepository } from "../restaurant/restaurant_repository.js";
 import { AppError } from "../../utils/AppError.js";
 import { assertValidObjectId } from "../../utils/validateObjectId.js";
+import { offerRepository } from "../offer/offer_repository.js";
+import { addMenuPrices } from "../offer/offer_service.js";
 
 const escapeRegex = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
@@ -67,7 +69,10 @@ export const getAllItems = async ({
     ];
   }
 
-  return await itemRepository.findItems(filter);
+  const items = await itemRepository.findItems(filter);
+  if (!items.length) return items;
+  const offers = await offerRepository.findActive(restaurantId);
+  return addMenuPrices(items, offers);
 };
 
 export const getItemById = async (id, restaurantId) => {
@@ -83,5 +88,6 @@ export const getItemById = async (id, restaurantId) => {
     throw new AppError("Item not found", 404);
   }
 
-  return item;
+  const offers = item.restaurantId ? await offerRepository.findActive(item.restaurantId) : [];
+  return addMenuPrices([item], offers)[0];
 };

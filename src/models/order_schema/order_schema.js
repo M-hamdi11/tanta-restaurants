@@ -20,6 +20,9 @@ const orderItemSchema = new mongoose.Schema(
       name: { type: localizedNameSchema },
     },
     price: { type: Number, required: true, min: 0 },
+    discountPerUnit: { type: Number, default: 0, min: 0 },
+    finalPrice: { type: Number, min: 0 },
+    offerId: { type: mongoose.Schema.Types.ObjectId, ref: "Offer" },
     quantity: { type: Number, required: true, min: 1, validate: Number.isInteger },
   },
   { _id: false }
@@ -48,6 +51,7 @@ const orderSchema = new mongoose.Schema(
       validate: (items) => items.length > 0,
     },
     subtotal: { type: Number, required: true, min: 0 },
+    discountTotal: { type: Number, default: 0, min: 0 },
     deliveryFee: { type: Number, default: 0, min: 0 },
     total: { type: Number, required: true, min: 0 },
     status: {

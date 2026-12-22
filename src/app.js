@@ -14,6 +14,9 @@ import restaurantRouter from "./modules/restaurant/restaurant_router.js";
 import categoryRouter from "./modules/category/category_router.js";
 import itemRouter from "./modules/item/item_router.js";
 import orderRouter from "./modules/order/order_router.js";
+import cuisineCategoryRouter from "./modules/cuisine_category/cuisine_category_router.js";
+import offerRouter from "./modules/offer/offer_router.js";
+import activeOfferRouter from "./modules/offer/active_offer_router.js";
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -40,7 +43,10 @@ app.use(async (req, res, next) => {
 });
 
 app.use("/restaurants/:restaurantId/orders", orderRouter);
+app.use("/restaurants/:restaurantId/offers", offerRouter);
+app.use("/offers", activeOfferRouter);
 app.use("/restaurants", restaurantRouter);
+app.use("/cuisine-categories", cuisineCategoryRouter);
 app.use("/categories", categoryRouter);
 app.use("/items", itemRouter);
 

@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "crepe",
+    "name": {
+      "ar": "كريب",
+      "en": "Crepe"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Crepe_fourree_p1040332.jpg",
+    "imageCredit": {
+      "author": "David Monniaux",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crepe_fourree_p1040332.jpg"
+    },
+    "order": 0,
+    "isActive": true
+  },
+  {
+    "slug": "fast-food",
+    "name": {
+      "ar": "وجبات سريعة",
+      "en": "Fast Food"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Fast_Food_for_Lunch_(Unsplash).jpg",
+    "imageCredit": {
+      "author": "Christopher Flowers",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fast_Food_for_Lunch_(Unsplash).jpg"
+    },
+    "order": 1,
+    "isActive": true
+  },
+  {
+    "slug": "koshary",
+    "name": {
+      "ar": "كشري",
+      "en": "Koshary"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Egyptian_food_Koshary.jpg",
+    "imageCredit": {
+      "author": "Dina Said",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg"
+    },
+    "order": 2,
+    "isActive": true
+  },
+  {
+    "slug": "seafood",
+    "name": {
+      "ar": "مأكولات بحرية",
+      "en": "Seafood"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sea_food_platter.jpg",
+    "imageCredit": {
+      "author": "Vinodbharani27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_food_platter.jpg"
+    },
+    "order": 3,
+    "isActive": true
+  },
+  {
+    "slug": "foul-taameya",
+    "name": {
+      "ar": "فول وطعمية",
+      "en": "Foul & Taameya"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
+    "imageCredit": {
+      "author": "Zachbe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"
+    },
+    "order": 4,
+    "isActive": true
+  }
+]
