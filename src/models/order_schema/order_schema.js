@@ -24,6 +24,7 @@ const orderItemSchema = new mongoose.Schema(
     finalPrice: { type: Number, min: 0 },
     offerId: { type: mongoose.Schema.Types.ObjectId, ref: "Offer" },
     quantity: { type: Number, required: true, min: 1, validate: Number.isInteger },
+    notes: { type: String, trim: true, maxlength: 300 },
   },
   { _id: false }
 );
@@ -38,6 +39,7 @@ const orderSchema = new mongoose.Schema(
     customer: {
       name: { type: String, required: true, trim: true },
       phone: { type: String, required: true, trim: true },
+      area: { type: String, trim: true },
       address: { type: String, trim: true },
     },
     orderType: {
@@ -45,6 +47,8 @@ const orderSchema = new mongoose.Schema(
       enum: ["delivery", "pickup", "dine_in"],
       required: true,
     },
+    tableNumber: { type: String, trim: true },
+    isGroupOrder: { type: Boolean, default: false },
     items: {
       type: [orderItemSchema],
       required: true,

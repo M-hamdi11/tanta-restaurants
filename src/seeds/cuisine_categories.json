@@ -78,5 +78,12 @@
     },
     "order": 4,
     "isActive": true
+  },
+  {
+    "slug": "grills",
+    "name": { "ar": "مشويات وأكل شرقي", "en": "Grills & Egyptian Food" },
+    "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg",
+    "order": 5,
+    "isActive": true
   }
 ]

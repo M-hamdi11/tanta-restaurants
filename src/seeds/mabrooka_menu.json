@@ -72,6 +72,16 @@
             "en": "Alexandrian Foul"
           },
           "price": 16,
+          "variants": [
+            {
+              "name": { "ar": "عيش بلدي", "en": "Baladi Bread" },
+              "price": 16
+            },
+            {
+              "name": { "ar": "عيش شامي", "en": "Shami Bread" },
+              "price": 16
+            }
+          ],
           "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ful_medames.jpg",
           "imageCredit": {
             "author": "Zachbe at en.wikipedia",

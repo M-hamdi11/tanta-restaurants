@@ -1,0 +1,44 @@
+{
+  "restaurant": {
+    "name": { "ar": "ميموز بيتزا", "en": "Memo's Pizza" },
+    "slug": "memos-pizza-tanta",
+    "tagline": { "ar": "طعم تفتكره", "en": "A taste to remember" },
+    "logo": "/images/restaurants/memos-pizza/memo-logo.jpeg",
+    "cover": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg",
+    "phones": ["15596"],
+    "currency": "EGP",
+    "defaultLanguage": "ar",
+    "address": { "ar": "طنطا", "en": "Tanta", "city": "Tanta" },
+    "socials": { "instagram": "https://www.instagram.com/memo_s_pizza/" }
+  },
+  "cuisineSlugs": ["fast-food"],
+  "categories": [
+    {
+      "name": { "ar": "بيتزا خضروات وجبن", "en": "Vegetable & Cheese Pizza" },
+      "image": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg",
+      "items": [
+        { "name": { "ar": "مارجريتا", "en": "Margherita" }, "price": 90, "variants": [{ "name": { "ar": "وسط", "en": "Medium" }, "price": 130 }, { "name": { "ar": "كبير", "en": "Large" }, "price": 160 }], "image": "/images/restaurants/memos-pizza/memo-pizza-pepperoni.jpeg" },
+        { "name": { "ar": "خضروات", "en": "Vegetables" }, "price": 100, "variants": [{ "name": { "ar": "وسط", "en": "Medium" }, "price": 140 }, { "name": { "ar": "كبير", "en": "Large" }, "price": 175 }], "image": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg" },
+        { "name": { "ar": "مشروم", "en": "Mushroom" }, "price": 105, "variants": [{ "name": { "ar": "وسط", "en": "Medium" }, "price": 145 }, { "name": { "ar": "كبير", "en": "Large" }, "price": 180 }], "image": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg" }
+      ]
+    },
+    {
+      "name": { "ar": "بيتزا الفراخ واللحوم", "en": "Chicken & Beef Pizza" },
+      "image": "/images/restaurants/memos-pizza/memo-pizza-pepperoni.jpeg",
+      "items": [
+        { "name": { "ar": "بيتزا لحوم", "en": "Beef Pizza" }, "price": 105, "variants": [{ "name": { "ar": "وسط", "en": "Medium" }, "price": 145 }, { "name": { "ar": "كبير", "en": "Large" }, "price": 180 }], "image": "/images/restaurants/memos-pizza/memo-pizza-pepperoni.jpeg" },
+        { "name": { "ar": "تشكن تكا", "en": "Chicken Tikka" }, "price": 145, "variants": [{ "name": { "ar": "وسط", "en": "Medium" }, "price": 205 }, { "name": { "ar": "كبير", "en": "Large" }, "price": 250 }], "image": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg" },
+        { "name": { "ar": "بلو بلو", "en": "Blue Blue" }, "price": 159, "variants": [{ "name": { "ar": "وسط", "en": "Medium" }, "price": 219 }, { "name": { "ar": "كبير", "en": "Large" }, "price": 264 }], "image": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg" }
+      ]
+    },
+    {
+      "name": { "ar": "سناكس وإضافات", "en": "Snacks & Additions" },
+      "image": "/images/restaurants/memos-pizza/memo-mozzarella-sticks.jpeg",
+      "items": [
+        { "name": { "ar": "موتزاريلا ستيكس", "en": "Mozzarella Sticks" }, "price": 69, "variants": [{ "name": { "ar": "10 قطع", "en": "10 pieces" }, "price": 89 }], "image": "/images/restaurants/memos-pizza/memo-mozzarella-sticks.jpeg" },
+        { "name": { "ar": "تشكن ستربس", "en": "Chicken Strips" }, "price": 69, "variants": [{ "name": { "ar": "10 قطع", "en": "10 pieces" }, "price": 99 }], "image": "/images/restaurants/memos-pizza/memo-pizza-variety.jpeg" },
+        { "name": { "ar": "صوصات", "en": "Sauces" }, "price": 10, "image": "/images/restaurants/memos-pizza/memo-menu-extras.jpeg" }
+      ]
+    }
+  ]
+}

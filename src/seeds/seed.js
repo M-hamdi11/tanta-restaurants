@@ -7,24 +7,26 @@ import { Category } from "../models/category_schema/category_schema.js";
 import { Item } from "../models/item_schema/item_schema.js";
 import { CuisineCategory } from "../models/cuisine_category_schema/cuisine_category_schema.js";
 
-const data = JSON.parse(await readFile(new URL("./mabrooka_menu.json", import.meta.url), "utf8"));
+const restaurantSeeds = await Promise.all(["mabrooka_menu.json", "memos_pizza_menu.json", "se_el_sayed_menu.json"].map(async (file) =>
+  JSON.parse(await readFile(new URL(`./${file}`, import.meta.url), "utf8"))
+));
 const cuisines = JSON.parse(await readFile(new URL("./cuisine_categories.json", import.meta.url), "utf8"));
-const cuisineSlugs = data.cuisineSlugs || [];
-if (!Array.isArray(cuisineSlugs) || cuisineSlugs.some((slug) => !cuisines.some((c) => c.slug === slug))) {
-  throw new Error("Unknown cuisine slug in restaurant seed");
-}
-
-// Validate the input before connecting or writing anything.
-if (!data.restaurant?.slug || !Array.isArray(data.categories)) {
-  throw new Error("Restaurant slug and categories array are required");
-}
-for (const category of data.categories) {
-  if (!category.name?.ar || !Array.isArray(category.items)) {
-    throw new Error("Each category needs an Arabic name and items array");
+for (const data of restaurantSeeds) {
+  const cuisineSlugs = data.cuisineSlugs || [];
+  if (!Array.isArray(cuisineSlugs) || cuisineSlugs.some((slug) => !cuisines.some((c) => c.slug === slug))) {
+    throw new Error(`Unknown cuisine slug in ${data.restaurant?.slug || "restaurant seed"}`);
   }
-  for (const item of category.items) {
-    if (!item.name?.ar || !Number.isFinite(item.price) || item.price < 0) {
-      throw new Error("Each item needs an Arabic name and a valid price");
+  if (!data.restaurant?.slug || !Array.isArray(data.categories)) {
+    throw new Error("Restaurant slug and categories array are required");
+  }
+  for (const category of data.categories) {
+    if (!category.name?.ar || !Array.isArray(category.items)) {
+      throw new Error("Each category needs an Arabic name and items array");
+    }
+    for (const item of category.items) {
+      if (!item.name?.ar || !Number.isFinite(item.price) || item.price < 0) {
+        throw new Error("Each item needs an Arabic name and a valid price");
+      }
     }
   }
 }
@@ -40,32 +42,35 @@ try {
     );
     cuisineIds.set(cuisine.slug, saved._id);
   }
-  const restaurant = await Restaurant.findOneAndUpdate(
-    { slug: data.restaurant.slug },
-    {
-      $set: data.restaurant,
-      $addToSet: { cuisineCategoryIds: { $each: cuisineSlugs.map((slug) => cuisineIds.get(slug)) } },
-    },
-    { upsert: true, new: true, runValidators: true }
-  );
-  let itemCount = 0;
-  for (const [categoryOrder, category] of data.categories.entries()) {
-    const { items, ...categoryData } = category;
-    const savedCategory = await Category.findOneAndUpdate(
-      { restaurantId: restaurant._id, "name.ar": category.name.ar },
-      { $set: { ...categoryData, restaurantId: restaurant._id, order: categoryOrder } },
+  for (const data of restaurantSeeds) {
+    const cuisineSlugs = data.cuisineSlugs || [];
+    const restaurant = await Restaurant.findOneAndUpdate(
+      { slug: data.restaurant.slug },
+      {
+        $set: data.restaurant,
+        $addToSet: { cuisineCategoryIds: { $each: cuisineSlugs.map((slug) => cuisineIds.get(slug)) } },
+      },
       { upsert: true, new: true, runValidators: true }
     );
-    for (const [itemOrder, item] of items.entries()) {
-      await Item.findOneAndUpdate(
-        { restaurantId: restaurant._id, categoryId: savedCategory._id, "name.ar": item.name.ar },
-        { $set: { ...item, restaurantId: restaurant._id, categoryId: savedCategory._id, order: itemOrder } },
+    let itemCount = 0;
+    for (const [categoryOrder, category] of data.categories.entries()) {
+      const { items, ...categoryData } = category;
+      const savedCategory = await Category.findOneAndUpdate(
+        { restaurantId: restaurant._id, "name.ar": category.name.ar },
+        { $set: { ...categoryData, restaurantId: restaurant._id, order: categoryOrder } },
         { upsert: true, new: true, runValidators: true }
       );
-      itemCount++;
+      for (const [itemOrder, item] of items.entries()) {
+        await Item.findOneAndUpdate(
+          { restaurantId: restaurant._id, categoryId: savedCategory._id, "name.ar": item.name.ar },
+          { $set: { ...item, restaurantId: restaurant._id, categoryId: savedCategory._id, order: itemOrder } },
+          { upsert: true, new: true, runValidators: true }
+        );
+        itemCount++;
+      }
     }
+    console.log(`Seeded ${restaurant.slug}: ${data.categories.length} categories, ${itemCount} items`);
   }
-  console.log(`Seeded ${restaurant.slug}: ${data.categories.length} categories, ${itemCount} items`);
 } catch (error) {
   console.error("Seed failed:", error.message);
   process.exitCode = 1;

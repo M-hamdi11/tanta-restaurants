@@ -17,6 +17,9 @@ export const buildOrderWhatsApp = (order, restaurant) => {
     `الهاتف: ${order.customer.phone}`,
     `نوع الطلب: ${({ delivery: "توصيل", pickup: "استلام", dine_in: "داخل المطعم" })[order.orderType] || order.orderType}`,
   ];
+  if (order.isGroupOrder) lines.push("الطلب لأكثر من شخص: نعم");
+  if (order.tableNumber) lines.push(`رقم الترابيزة: ${order.tableNumber}`);
+  if (order.customer.area) lines.push(`المنطقة: ${order.customer.area}`);
   if (order.customer.address) lines.push(`العنوان: ${order.customer.address}`);
   lines.push("", "الأصناف");
   for (const item of order.items) {
@@ -24,6 +27,7 @@ export const buildOrderWhatsApp = (order, restaurant) => {
     const variant = item.variant?.name?.ar || item.variant?.name?.en;
     const unitPrice = item.finalPrice ?? item.price;
     lines.push(`• ${name}${variant ? ` (${variant})` : ""} × ${item.quantity} — ${unitPrice.toFixed(2)} ${currency} للقطعة`);
+    if (item.notes) lines.push(`  ملاحظة الصنف: ${item.notes}`);
   }
   lines.push("", `قبل الخصم: ${order.subtotal.toFixed(2)} ${currency}`);
   lines.push(`الخصم: ${(order.discountTotal || 0).toFixed(2)} ${currency}`);

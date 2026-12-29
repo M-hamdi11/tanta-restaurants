@@ -28,6 +28,7 @@ app.use(cors());
 app.use(compression());
 app.use(morgan("dev"));
 app.use(express.json());
+app.use("/images", express.static(path.resolve("public/images")));
 
 app.get("/health", (req, res) => {
   res.status(200).json({ success: true, status: "ok" });

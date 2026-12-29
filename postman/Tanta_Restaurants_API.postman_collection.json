@@ -1,0 +1,506 @@
+{
+  "info": {
+    "name": "Tanta Restaurants API",
+    "description": "Restaurant API. Start with Get restaurants, Get restaurant categories, then Get restaurant items to fill IDs. Creation and deletion requests change the selected database. Switch baseUrl to http://localhost:3000 for local testing.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://tanta-restaurants.vercel.app"
+    },
+    {
+      "key": "restaurantId",
+      "value": ""
+    },
+    {
+      "key": "categoryId",
+      "value": ""
+    },
+    {
+      "key": "itemId",
+      "value": ""
+    },
+    {
+      "key": "variantId",
+      "value": ""
+    },
+    {
+      "key": "offerId",
+      "value": ""
+    },
+    {
+      "key": "orderId",
+      "value": ""
+    },
+    {
+      "key": "offerEndsAt",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health"
+      },
+      "response": []
+    },
+    {
+      "name": "Restaurants",
+      "item": [
+        {
+          "name": "Get restaurants",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/restaurants"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const json = pm.response.json();",
+                  "  const id = json.data?.[0]?._id;",
+                  "  if (id) pm.collectionVariables.set(\"restaurantId\", id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Get restaurant",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Filter restaurants by cuisine",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/restaurants?cuisine=koshary"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Cuisine categories",
+      "item": [
+        {
+          "name": "Get cuisine categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/cuisine-categories"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "item": [
+        {
+          "name": "Get all categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/categories"
+          },
+          "response": []
+        },
+        {
+          "name": "Get restaurant categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/categories/restaurant/{{restaurantId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const json = pm.response.json();",
+                  "  const id = json.data?.[0]?._id;",
+                  "  if (id) pm.collectionVariables.set(\"categoryId\", id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Get category",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/categories/{{categoryId}}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Items",
+      "item": [
+        {
+          "name": "Get all items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items"
+          },
+          "response": []
+        },
+        {
+          "name": "Get restaurant items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items/restaurant/{{restaurantId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const json = pm.response.json();",
+                  "  const id = json.data?.[0]?._id;",
+                  "  if (id) pm.collectionVariables.set(\"itemId\", id);",
+                  "}",
+                  "if (pm.response.code === 200) {",
+                  "  const variant = pm.response.json().data?.[0]?.variants?.[0]?._id;",
+                  "  if (variant) pm.collectionVariables.set(\"variantId\", variant);",
+                  "  else pm.collectionVariables.unset(\"variantId\");",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Get restaurant category items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items/restaurant/{{restaurantId}}/category/{{categoryId}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Get category items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items/category/{{categoryId}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Get item",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items/{{itemId}}"
+          },
+          "response": []
+        },
+        {
+          "name": "Search available restaurant items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items?restaurantId={{restaurantId}}&isAvailable=true&search=foul"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Recommendations – ممكن يعجبك كمان",
+      "description": "الـ Flutter يعرض كاتيجوريز المطعم كاختيارات، ثم يعرض أصناف الكاتيجوري المحددة. غيّر categoryId إلى الـ _id الخاص بالكاتيجوري التي اختارها العميل.",
+      "item": [
+        {
+          "name": "Get recommendation categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/categories/restaurant/{{restaurantId}}",
+            "description": "يرجع كاتيجوريز المطعم التي ستظهر كفلاتر داخل قسم ممكن يعجبك كمان."
+          },
+          "response": []
+        },
+        {
+          "name": "Get recommended items for category",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/items/restaurant/{{restaurantId}}/category/{{categoryId}}",
+            "description": "يرجع الأصناف وأسعارها واختياراتها (variants) للكاتيجوري المختارة. أضف الصنف إلى items عند إرسال الأوردر."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Offers",
+      "item": [
+        {
+          "name": "Get active offers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/offers"
+          },
+          "response": []
+        },
+        {
+          "name": "Get restaurant offers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/offers"
+          },
+          "response": []
+        },
+        {
+          "name": "Create offer",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/offers",
+            "description": "Creates an inactive example offer. Enable it explicitly when ready.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": {\n    \"ar\": \"عرض تجريبي خصم 15%\",\n    \"en\": \"Demo 15% Off\"\n  },\n  \"discountType\": \"percentage\",\n  \"discountValue\": 15,\n  \"itemIds\": [\n    \"{{itemId}}\"\n  ],\n  \"startsAt\": \"{{$isoTimestamp}}\",\n  \"endsAt\": \"{{offerEndsAt}}\",\n  \"isActive\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.variables.set(\"offerEndsAt\", new Date(Date.now() + 7 * 86400000).toISOString());"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const json = pm.response.json();",
+                  "  const id = json.data?._id;",
+                  "  if (id) pm.collectionVariables.set(\"offerId\", id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Update offer",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/offers/{{offerId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"discountValue\": 10\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Enable offer",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/offers/{{offerId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isActive\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Disable offer",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/offers/{{offerId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isActive\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete offer",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/offers/{{offerId}}"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "item": [
+        {
+          "name": "Create order",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/orders",
+            "description": "Creates a real order in the configured database. The response includes restaurant.whatsapp and whatsapp.url.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customer\": {\n    \"name\": \"Ahmed\",\n    \"phone\": \"01012345678\",\n    \"area\": \"طنطا\",\n    \"address\": \"شارع المثال، رقم البيت\"\n  },\n  \"orderType\": \"delivery\",\n  \"isGroupOrder\": true,\n  \"items\": [\n    {\n      \"itemId\": \"{{itemId}}\",\n      \"quantity\": 2,\n      \"notes\": \"من غير شطة\"\n    },\n    {\n      \"itemId\": \"{{itemId}}\",\n      \"quantity\": 1,\n      \"notes\": \"زيادة طحينة\"\n    }\n  ],\n  \"notes\": \"اتصل قبل الوصول\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const json = pm.response.json();",
+                  "  const id = json.data?._id;",
+                  "  if (id) pm.collectionVariables.set(\"orderId\", id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Create order with variant",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/orders",
+            "description": "Set variantId to a variant belonging to itemId before sending.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customer\": {\n    \"name\": \"Ahmed\",\n    \"phone\": \"01012345678\",\n    \"area\": \"طنطا\",\n    \"address\": \"شارع المثال، رقم البيت\"\n  },\n  \"orderType\": \"delivery\",\n  \"isGroupOrder\": false,\n  \"items\": [\n    {\n      \"itemId\": \"{{itemId}}\",\n      \"variantId\": \"{{variantId}}\",\n      \"quantity\": 1,\n      \"notes\": \"ملاحظات اختيارية على الصنف\"\n    }\n  ],\n  \"notes\": \"ملاحظات عامة على الطلب\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const json = pm.response.json();",
+                  "  const id = json.data?._id;",
+                  "  if (id) pm.collectionVariables.set(\"orderId\", id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Get order",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/restaurants/{{restaurantId}}/orders/{{orderId}}"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

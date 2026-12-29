@@ -1,0 +1,66 @@
+{
+  "restaurant": {
+    "name": { "ar": "سي السيد", "en": "Se El-Sayed" },
+    "slug": "se-el-sayed-tanta",
+    "tagline": { "ar": "أكل شرقي ومشويات", "en": "Egyptian food & grills" },
+    "logo": "/images/restaurants/se-el-sayed/sayed-logo.jpeg",
+    "cover": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg",
+    "whatsapp": "+201070992712",
+    "phones": ["+201070992712", "+201070992713", "+201070992714", "+201070992715"],
+    "currency": "EGP",
+    "defaultLanguage": "ar",
+    "address": { "ar": "طنطا، شارع الحلو، بجوار نادي سيتي كلوب", "en": "El-Helo Street, near City Club, Tanta", "city": "Tanta" },
+    "socials": { "instagram": "https://www.instagram.com/CeElsagedRestaurant/" }
+  },
+  "cuisineSlugs": ["grills"],
+  "categories": [
+    {
+      "name": { "ar": "فتة", "en": "Fattah" },
+      "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg",
+      "items": [
+        { "name": { "ar": "فتة سادة", "en": "Plain Fattah" }, "price": 70, "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg" },
+        { "name": { "ar": "فتة كوارع", "en": "Trotters Fattah" }, "price": 230, "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg" },
+        { "name": { "ar": "فتة موزة ضاني", "en": "Lamb Shank Fattah" }, "price": 440, "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg" },
+        { "name": { "ar": "فتة لحمة محمرة", "en": "Fried Meat Fattah" }, "price": 210, "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg" }
+      ]
+    },
+    {
+      "name": { "ar": "شاورما", "en": "Shawarma" },
+      "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg",
+      "items": [
+        { "name": { "ar": "ساندوتش شاورما فراخ وسط", "en": "Chicken Shawarma Sandwich, Medium" }, "price": 60 },
+        { "name": { "ar": "ساندوتش شاورما فراخ جامبو", "en": "Chicken Shawarma Sandwich, Jumbo" }, "price": 75 },
+        { "name": { "ar": "ساندوتش شاورما لحمة بلدي وسط", "en": "Baladi Beef Shawarma Sandwich, Medium" }, "price": 70 },
+        { "name": { "ar": "ساندوتش شاورما لحمة بلدي جامبو", "en": "Baladi Beef Shawarma Sandwich, Jumbo" }, "price": 90 },
+        { "name": { "ar": "ساندوتش شاورما لحمة كندوز", "en": "Beef Shawarma Sandwich" }, "price": 70 },
+        { "name": { "ar": "ساندوتش شاورما فراخ كريسبي", "en": "Crispy Chicken Shawarma Sandwich" }, "price": 60 }
+      ]
+    },
+    {
+      "name": { "ar": "شوربات وسلطات", "en": "Soups & Salads" },
+      "image": "/images/restaurants/se-el-sayed/sayed-menu-1.jpeg",
+      "items": [
+        { "name": { "ar": "شوربة لسان عصفور", "en": "Orzo Soup" }, "price": 30 },
+        { "name": { "ar": "شوربة باللحمة", "en": "Meat Soup" }, "price": 60 },
+        { "name": { "ar": "شوربة سي السيد", "en": "Se El-Sayed Soup" }, "price": 100 },
+        { "name": { "ar": "سلطة بلدي", "en": "Baladi Salad" }, "price": 15 },
+        { "name": { "ar": "طحينة", "en": "Tahini" }, "price": 15 },
+        { "name": { "ar": "بابا غنوج", "en": "Baba Ghanoush" }, "price": 15 },
+        { "name": { "ar": "سلطة خضراء", "en": "Green Salad" }, "price": 20 },
+        { "name": { "ar": "سلطة جرجير", "en": "Arugula Salad" }, "price": 30 },
+        { "name": { "ar": "بطاطس", "en": "French Fries" }, "price": 35 }
+      ]
+    },
+    {
+      "name": { "ar": "مشويات", "en": "Grills" },
+      "image": "/images/restaurants/se-el-sayed/sayed-grill-platter.jpeg",
+      "items": [
+        { "name": { "ar": "كفتة", "en": "Kofta" }, "price": 225, "variants": [{ "name": { "ar": "ثلث كيلو", "en": "One third kilo" }, "price": 300 }, { "name": { "ar": "نصف كيلو", "en": "Half kilo" }, "price": 450 }, { "name": { "ar": "كيلو", "en": "Kilo" }, "price": 900 }] },
+        { "name": { "ar": "طرب", "en": "Tarb" }, "price": 240, "variants": [{ "name": { "ar": "ثلث كيلو", "en": "One third kilo" }, "price": 317 }, { "name": { "ar": "نصف كيلو", "en": "Half kilo" }, "price": 475 }, { "name": { "ar": "كيلو", "en": "Kilo" }, "price": 950 }] },
+        { "name": { "ar": "سجق", "en": "Sausage" }, "price": 180, "variants": [{ "name": { "ar": "ثلث كيلو", "en": "One third kilo" }, "price": 240 }, { "name": { "ar": "نصف كيلو", "en": "Half kilo" }, "price": 360 }, { "name": { "ar": "كيلو", "en": "Kilo" }, "price": 720 }] },
+        { "name": { "ar": "استيك", "en": "Steak" }, "price": 250, "variants": [{ "name": { "ar": "ثلث كيلو", "en": "One third kilo" }, "price": 335 }, { "name": { "ar": "نصف كيلو", "en": "Half kilo" }, "price": 500 }, { "name": { "ar": "كيلو", "en": "Kilo" }, "price": 1000 }] },
+        { "name": { "ar": "كباب ضاني", "en": "Lamb Kebab" }, "price": 300, "variants": [{ "name": { "ar": "ثلث كيلو", "en": "One third kilo" }, "price": 400 }, { "name": { "ar": "نصف كيلو", "en": "Half kilo" }, "price": 600 }, { "name": { "ar": "كيلو", "en": "Kilo" }, "price": 1200 }] }
+      ]
+    }
+  ]
+}
