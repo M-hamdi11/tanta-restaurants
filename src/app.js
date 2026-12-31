@@ -1,5 +1,5 @@
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import express from "express";
 import "dotenv/config";
 import helmet from "helmet";
@@ -21,14 +21,20 @@ import activeOfferRouter from "./modules/offer/active_offer_router.js";
 const app = express();
 const port = process.env.PORT || 3000;
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
 app.set("trust proxy", 1);
 
-app.use(helmet());
+app.use(
+  helmet({
+    crossOriginResourcePolicy: { policy: "cross-origin" },
+  })
+);
 app.use(cors());
 app.use(compression());
 app.use(morgan("dev"));
 app.use(express.json());
-app.use("/images", express.static(path.resolve("public/images")));
+app.use("/images", express.static(path.resolve(__dirname, "../public/images")));
 
 app.get("/health", (req, res) => {
   res.status(200).json({ success: true, status: "ok" });
